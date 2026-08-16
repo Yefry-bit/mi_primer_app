@@ -50,7 +50,6 @@ DateTime leerFecha(Map<String, dynamic> json, String clave) {
   return fecha.toUtc();
 }
 
-/// Lee un campo Map<String, dynamic> obligatorio (para objetos anidados).
 Map<String, dynamic> leerMapa(Map<String, dynamic> json, String clave) {
   final valor = json[clave];
 
