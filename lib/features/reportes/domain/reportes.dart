@@ -10,7 +10,7 @@ part 'reportes.freezed.dart';
 abstract class Reporte with _$Reporte {
   const factory Reporte({
     required String id,
-    required String titulo,
+    required String titulo, 
     required String descripcion,
     required Ubicacion ubicacion,
     required DateTime creadoEn,
